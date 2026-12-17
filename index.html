@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Solar System(Assignment)</title>
+</head>
+<body link="#000000" alink="#000000">
+	<header class="site-header">
+        <section class="brand-bar">
+            <a href="/" aria-label="Home">
+                <img src="planetlogo.png" alt="Logo" width="24" height="24">
+            </a>
+        </section>
+        <hr>
+        <section class="hero-section">
+            <h1>Explore Our Solar System Through Data</h1>
+            <p>Understand the planets not just by name, but by measurable facts. From size and mass to gravity and density, this page breaks down the solar system in a clear, data-driven way.</p>
+            <nav aria-label="main-navigation">
+                <a href="#planetary-data">Explore the data</a> &emsp;
+                <a href="#contact-section">Contact us</a>
+            </nav>
+        </section>
+    </header>
+
+    <hr>
+
+    <main class="page-main">
+        <section class="data-overview">
+            <article class="overview-article">
+                <h2>How Planetary Data Helps Us Understand Space</h2>
+                <p>
+                    Planetary science goes beyond images. Comparing <b>mass</b>, <b>diameter</b>, <b>gravity</b>, and <b>density</b>, we gain insight into how planets form, behave, and interact within the solar system
+                </p>
+            </article>
+
+            <video controls autoplay muted loop width="500" height="280" poster="sol-prev.jpg">
+                <source src="sol.mp4" type="video/mp4">
+                <source src="sol.webm" type="video/webm">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <hr>
+
+        <section class="visual-comparison">
+            <article class="comparison-article">
+                <h2>Visualizing the Differences Between Planets</h2>
+                <p>
+                    Each planet in our solar system has unique physical characteristics. Visual comparisons help highlight how vastly different terrestrial planets are from gas giants and ice giants.
+                </p>
+                <figure class="planet-figure">
+                    <img src="planets.jpg" alt="Our solar system side by side" width="500" height="300" loading="lazy"/>
+                    <figcaption>Visual size and structure comparison across major planetary groups in our solar system.</figcaption>
+				</figure>
+			</article>
+        </section>
+        <hr>
+
+        <section id="planetary-data" class="planetary-data-section">
+            <h2>Planetary Facts at a Glance</h2>
+            <p>
+                Below is a comparative table of major planets in our solar system. The data highlights key physical properties used by astronomers and researchers worldwide.
+            </p>
+           
+            <table border="1">
+                <caption>Data about the planets of our solar system (Planetary facts taken from Nasa)</caption>
+                <thead>
+                    <tr>
+                        <th colspan= "2" scope="col"></th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Mass (10 24kg)</th>
+                        <th scope="col">Diameter (km)</th>
+                        <th scope="col">Density (kg/m3)</th>
+                        <th scope="col">Gravity (m/s2)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="rowgroup" rowspan="4" colspan="2">Terrestrial Planets</th>
+                        <td>Mercury</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Venus</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Earth</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Mars</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <th scope="rowgroup" rowspan="4">Jovian Planets</th>
+                        <th scope="rowgroup" rowspan="2">Gas Giants</th>
+                        <td>Jupiter</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Saturn</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <th scope="rowgroup" rowspan="2">Ice Giants</th>
+                        <td>Uranus</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <td>Neptune</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" colspan="2">Dwarf Planets</th>
+                        <td>Pluto</td>
+                        <td>0.330</td>
+                        <td>4,878</td>
+                        <td>5427</td>
+                        <td>3.7</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <hr>
+
+        <section id="contact-section" class="contact-form-section" aria-labelledby="form-heading">
+            <h2 id="form-heading">Have Questions About Planetary Science?</h2>
+            <p>
+                Interested in learning more about space, astronomy, or how planetary data is collected and analyzed? <br> Reach out and we'll get back to you
+            </p>
+            <form action="#" method="post">
+                <div class="form-field">
+                    <label for="full-name">Full Name*</label><br>
+                    <input type="text" id="full-name" name="fullName" minlength="10" maxlength="20" placeholder="Full name" required>
+                </div>
+                <br>
+                <div class="form-field">
+                    <label for="email">Email*</label><br>
+                    <input type="email" id="email" name="email" placeholder="example@example.com" required>
+                </div>
+                <br>
+                <div class="form-field">
+                    <label for="city">City*</label><br>
+                    <select id="city" name="city" required>
+                        <option value="" disabled selected>Choose city</option>
+						<option value="lekki">Lekki</option>
+						<option value="victoria-island">Victoria Island</option>
+						<option value="ikeja">Ikeja</option>
+						<option value="surulere">Surulere</option>
+						<option value="yaba">Yaba</option>
+						<option value="ajah">Ajah</option>
+						<option value="maryland">Maryland</option>
+						<option value="ikoyi">Ikoyi</option>
+						<option value="festac">Festac</option>
+						<option value="gbagada">Gbagada</option>
+					</select>
+                </div>
+                <br>
+                <div class="form-field">
+                    <label for="phone">Phone Number*</label><br>
+                    <input type="tel" id="phone" name="phone" maxlength="11" placeholder="Please enter a valid phone number." required>
+                </div>
+                <br>
+                <div class="form-field">
+                    <label for="message">Message*</label><br>
+                    <textarea id="message" name="message" placeholder="Enter your message" maxlength="100" required></textarea> <br>
+                    <small>100 characters</small>
+                </div>
+                <br><br>
+                <fieldset class="contact-preference">
+                    <legend>How should we contact you?</legend>
+                    <input type="radio" id="contact-phone" name="contactMethod" value="phone" required>
+                    <label for="contact-phone">Phone</label>
+
+                    <input type="radio" id="contact-email" name="contactMethod" value="email">
+                    <label for="contact-email">Email</label>
+
+                    <input type="radio" id="contact-both" name="contactMethod" value="both">
+                    <label for="contact-both">Both</label>
+                </fieldset>
+
+                <fieldset class="referral-source">
+                    <legend>How did you hear about us?</legend>
+                    <input type="checkbox" id="friend" name="heardAbout" value="friend" checked>
+                    <label for="friend">Friend</label>
+
+                    <input type="checkbox" id="ts-acad" name="heardAbout" value="ts-acad">
+                    <label for="ts-acad">Ts Academy</label>
+
+                    <input type="checkbox" id="others" name="heardAbout" value="others">
+                    <label for="others">Others</label>
+                </fieldset>
+                <button type="submit">Submit</button>
+                <br><br>
+            </form>
+        </section>
+
+        <hr>
+
+    </main>
+
+    <footer class="site-footer">
+        <section class="about-section">
+            <h2>About</h2>
+            <ul>
+                <li><a href="#">Planetary Facts</a></li>
+                <li><a href="#">Gallery</a></li>
+                <li><a href="#">World Records</a></li>
+                <li><a href="#">Guides</a></li>
+            </ul>
+        </section>
+
+        <hr>
+        <section class="footer-bottom">
+            <p>&copy; 2026 C. Michael. &nbsp; Design by Amaka &emsp;  All rights reserved</p>
+            <nav aria-label="footer-navigation">
+                <a href="#">Privacy &amp; Policy</a> &emsp;
+                <a href="#">Terms &amp; Condition</a>
+            </nav>
+        </section>
+    </footer>
+</body>
+</html>
